@@ -1,0 +1,273 @@
+@import url(DM Sans);
+body {
+  font-family: [DM Sans];
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.create {
+  width: 100px;
+  color: hsl(0, 0%, 7%);
+  font-size: 16px;
+  font-family:;
+  font-weight: 500;
+}
+
+.quick {
+  color: hsl(256, 52%, 52%);
+  font-size: 17px;
+  font-family: Arial;
+  font-weight: 600;
+}
+.create-image {
+  width: 120px;
+  margin-top: 10px;
+}
+
+.all-in {
+  background-color: hsl(31, 66%, 93%);
+  max-width: 130px;
+  margin-left: 29px;
+  margin-top: 15px;
+  height: 160px;
+  padding-top: 40px;
+  padding-left: 20px;
+  padding-right: 10px;
+  position: relative;
+}
+
+.all-in-second {
+  background-color: hsl(256, 67%, 59%);
+  width: 200px;
+  height: 170px;
+  margin-left: 15px;
+  margin-top: 15px;
+  border-radius: 5px;
+  padding-right: 25px;
+  padding-left: 25px;
+}
+
+.social-10x-div {
+  display: flex;
+  margin-top: 25px;
+}
+
+.second-image {
+  width: 70px;
+}
+.first-all {
+  display: flex;
+  margin-bottom: 0;
+}
+.social-10x-div {
+  margin-left: 15px;
+  max-width: 200px;
+  position: relative;
+  margin-top: 20px;
+}
+
+.social-div {
+  font-size: 25px;
+  font-weight: 500;
+  color: white;
+  font-family: arial;
+}
+
+.ten-div {
+  margin-left: 2px;
+  font-size: 23px;
+  font-family: Arial;
+  font-weight: 500;
+  color: hsl(39, 100%, 71%);
+}
+.faster-div {
+  font-size: 23px;
+  font-weight: 500;
+  color: white;
+  margin-left: 30px;
+}
+
+.second-image-div {
+  margin-left: 58px;
+}
+.reviews {
+  font-size: 8px;
+  color: white;
+  margin-left: 50px;
+}
+.all-in-third {
+  background-color: hsl(254, 88%, 90%);
+  margin-left: 18px;
+  width: 140px;
+  border-radius: 5px;
+  height: 310px;
+  margin-top: 15px;
+  padding-left:;
+}
+.schedule {
+  max-width: 100px;
+  font-family: arial;
+  font-size: 14px;
+  font-weight: 500;
+  margin-left: 20px;
+  margin-top: 20px;
+  color: hsl(0, 0%, 7%);
+}
+.third-image {
+  width: 123px;
+  margin-left: 20px;
+  margin-top: 10px;
+  height: 150px;
+}
+.third-image-div {
+}
+.optimization {
+  margin-left: 20px;
+  font-size: 12px;
+  width: 110px;
+  margin-top: 5px;
+}
+
+.all-in-fourth {
+  background-color: hsl(39, 86%, 67%);
+  width: 150px;
+  padding-top:px;
+  position: absolute;
+  top: 226px;
+  margin-left: 30px;
+  display: inline-block;
+  height: 230px;
+  border-radius: 5px;
+}
+
+.content {
+  width: 80px;
+  margin-left: 10px;
+  margin-top: 10px;
+  font-family: Arial;
+  font-weight: 600;
+}
+.fourth-image {
+  width: 125px;
+  height: 100px;
+  margin-left: 13px;
+  margin-top: 20px;
+}
+.image-one {
+  width: 120px;
+}
+.image-one-manage {
+  display: inline-block;
+  position: absolute;
+  top: 200px;
+  margin-left: 195px;
+  background-color: white;
+  width: 115px;
+  border-radius: 5px;
+  height: 110px;
+  padding-top: 15px;
+}
+
+.manage {
+  width: 100px;
+  margin-left: 10px;
+  margin-top: 10px;
+  font-family: Arial;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.image-two-maintain {
+  display: inline-block;
+  position: absolute;
+  top: 200px;
+  margin-left: 330px;
+
+  width: 115px;
+  height: 125px;
+  border-radius: 5px;
+  background-color: hsl(39, 90%, 72%);
+}
+
+.maintain {
+  width: 150px;
+  margin-left: 10px;
+  margin-top: 10px;
+  font-family: Arial;
+  font-weight: 600;
+  font-size: 14px;
+  width: 100px;
+}
+
+.image-two {
+  width: 85px;
+  height: 45px;
+  margin-left: 10px;
+  margin-top: 5px;
+}
+
+.number-audience-image {
+  display: inline-block;
+  position: absolute;
+  top: 340px;
+  margin-left: 195px;
+  background-color: white;
+  width: 115px;
+  height: 105px;
+  border-radius: 5px;
+  padding-top: 10px;
+}
+
+.image-second {
+  width: 60px;
+  margin-top: 30px;
+  margin-left: 10px;
+}
+
+.number {
+  font-size: 25px;
+  margin-left: 10px;
+}
+
+.audience {
+  font-size: 10px;
+  margin-left: 5px;
+}
+
+.imog {
+  width: 80px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+.imog-grow {
+  display: flex;
+  width: 200px;
+}
+
+.lastly {
+  display: inline-block;
+  position: absolute;
+  top: 340px;
+  margin-left: 330px;
+  background-color: hsl(256, 67%, 59%);
+  width: 272px;
+  height: 105px;
+  border-radius: 5px;
+  padding-top: 10px;
+}
+
+.grow {
+  color: white;
+  margin-top: 20px;
+  margin-left: 15px;
+  font-size: 15px;
+}
+
+.all {
+  background-color: hsl(0, 10%, 90%);
+  height: 500px;
+}
